@@ -23,29 +23,52 @@ class EpisodicDataset(torch.utils.data.Dataset):
     def __getitem__(self, index):
         sample_full_episode = False # hardcode
 
-        episode_id = self.episode_ids[index]
+        episode_id = int(self.episode_ids[index])
         dataset_path = os.path.join(self.dataset_dir, f'episode_{episode_id}.hdf5')
         with h5py.File(dataset_path, 'r') as root:
-            is_sim = root.attrs['sim']
-            original_action_shape = root['/action'].shape
-            episode_len = original_action_shape[0]
+            episode_len = root['/action'].shape[0]
             if sample_full_episode:
                 start_ts = 0
             else:
-                start_ts = np.random.choice(episode_len)
-            # get observation at start_ts only
-            qpos = root['/observations/qpos'][start_ts]
-            qvel = root['/observations/qvel'][start_ts]
-            image_dict = dict()
-            for cam_name in self.camera_names:
-                image_dict[cam_name] = root[f'/observations/images/{cam_name}'][start_ts]
-            # get all actions after and including start_ts
-            if is_sim:
-                action = root['/action'][start_ts:]
-                action_len = episode_len - start_ts
-            else:
-                action = root['/action'][max(0, start_ts - 1):] # hack, to make timesteps more aligned
-                action_len = episode_len - max(0, start_ts - 1) # hack, to make timesteps more aligned
+                start_ts = int(np.random.choice(episode_len))
+            return self._read_window(root, episode_id, start_ts)
+
+    def sample_window(self, episode_id):
+        """Load one random start time from a specific episode."""
+        episode_id = int(episode_id)
+        dataset_path = os.path.join(self.dataset_dir, f'episode_{episode_id}.hdf5')
+        with h5py.File(dataset_path, 'r') as root:
+            episode_len = root['/action'].shape[0]
+            start_ts = int(np.random.choice(episode_len))
+            return self._read_window(root, episode_id, start_ts)
+
+    def get_window(self, episode_id, start_ts):
+        """Load the observation and action chunk that starts at an exact timestep.
+
+        Random sampling still goes through `__getitem__`. Boundary restarts call
+        this so the start is the detected timestep rather than a new random one.
+        """
+        episode_id = int(episode_id)
+        dataset_path = os.path.join(self.dataset_dir, f'episode_{episode_id}.hdf5')
+        with h5py.File(dataset_path, 'r') as root:
+            return self._read_window(root, episode_id, int(start_ts))
+
+    def _read_window(self, root, episode_id, start_ts):
+        is_sim = root.attrs['sim']
+        original_action_shape = root['/action'].shape
+        episode_len = original_action_shape[0]
+        # get observation at start_ts only
+        qpos = root['/observations/qpos'][start_ts]
+        image_dict = dict()
+        for cam_name in self.camera_names:
+            image_dict[cam_name] = root[f'/observations/images/{cam_name}'][start_ts]
+        # get all actions after and including start_ts
+        if is_sim:
+            action = root['/action'][start_ts:]
+            action_len = episode_len - start_ts
+        else:
+            action = root['/action'][max(0, start_ts - 1):] # hack, to make timesteps more aligned
+            action_len = episode_len - max(0, start_ts - 1) # hack, to make timesteps more aligned
 
         self.is_sim = is_sim
         padded_action = np.zeros(original_action_shape, dtype=np.float32)
@@ -73,7 +96,7 @@ class EpisodicDataset(torch.utils.data.Dataset):
         action_data = (action_data - self.norm_stats["action_mean"]) / self.norm_stats["action_std"]
         qpos_data = (qpos_data - self.norm_stats["qpos_mean"]) / self.norm_stats["qpos_std"]
 
-        return image_data, qpos_data, action_data, is_pad
+        return image_data, qpos_data, action_data, is_pad, episode_id, start_ts
 
 
 def get_norm_stats(dataset_dir, num_episodes):

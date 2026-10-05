@@ -24,7 +24,7 @@ class ACTPolicy(nn.Module):
             actions = actions[:, :self.model.num_queries]
             is_pad = is_pad[:, :self.model.num_queries]
 
-            a_hat, is_pad_hat, (mu, logvar) = self.model(qpos, image, env_state, actions, is_pad)
+            a_hat, is_pad_hat, (mu, logvar), _ = self.model(qpos, image, env_state, actions, is_pad)
             total_kld, dim_wise_kld, mean_kld = kl_divergence(mu, logvar)
             loss_dict = dict()
             all_l1 = F.l1_loss(actions, a_hat, reduction='none')
@@ -34,8 +34,29 @@ class ACTPolicy(nn.Module):
             loss_dict['loss'] = loss_dict['l1'] + loss_dict['kl'] * self.kl_weight
             return loss_dict
         else: # inference time
-            a_hat, _, (_, _) = self.model(qpos, image, env_state) # no action, sample from prior
+            a_hat, _, (_, _), _ = self.model(qpos, image, env_state) # no action, sample from prior
             return a_hat
+
+    def probe(self, qpos, image, actions, is_pad):
+        """Inference-style forward that still scores every horizon position.
+
+        The CVAE posterior is replaced by a zero latent. `per_position_l1` is
+        [B, H]: joints are averaged, the horizon axis is not. `obs_tokens` is
+        the proprio + visual sequence that enters the transformer, before the
+        latent token. Callers use both to estimate a feedback boundary. This
+        does not change the training loss in `__call__`.
+        """
+        env_state = None
+        normalize = transforms.Normalize(mean=[0.485, 0.456, 0.406],
+                                         std=[0.229, 0.224, 0.225])
+        image = normalize(image)
+        actions = actions[:, :self.model.num_queries]
+        is_pad = is_pad[:, :self.model.num_queries]
+        a_hat, _, (_, _), obs_tokens = self.model(
+            qpos, image, env_state, actions, is_pad, probe_mode=True)
+        all_l1 = F.l1_loss(actions, a_hat, reduction='none')
+        per_position_l1 = all_l1.mean(dim=-1)
+        return per_position_l1, obs_tokens, is_pad
 
     def configure_optimizers(self):
         return self.optimizer

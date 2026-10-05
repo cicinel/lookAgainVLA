@@ -1,4 +1,13 @@
 import torch
+if not torch.cuda.is_available():
+    _fallback_device = torch.device("mps" if torch.backends.mps.is_available() else "cpu")
+
+    def _cuda(self, device=None):
+        return self.to(_fallback_device)
+
+    torch.nn.Module.cuda = _cuda
+    torch.Tensor.cuda = _cuda
+
 import numpy as np
 import os
 import pickle
@@ -17,6 +26,10 @@ from policy import ACTPolicy, CNNMLPPolicy
 from visualize_episodes import save_videos
 
 from sim_env import BOX_POSE
+
+import json
+
+from feedback_horizon import probe_policy
 
 import IPython
 e = IPython.embed
@@ -42,7 +55,7 @@ def main(args):
         from aloha_scripts.constants import TASK_CONFIGS
         task_config = TASK_CONFIGS[task_name]
     dataset_dir = task_config['dataset_dir']
-    num_episodes = task_config['num_episodes']
+    num_episodes = int(os.environ.get("ACT_NUM_EPISODES", task_config['num_episodes']))
     episode_len = task_config['episode_len']
     camera_names = task_config['camera_names']
 
@@ -85,7 +98,11 @@ def main(args):
         'seed': args['seed'],
         'temporal_agg': args['temporal_agg'],
         'camera_names': camera_names,
-        'real_robot': not is_sim
+        'real_robot': not is_sim,
+        'probe_every': args['probe_every'],
+        'probe_episodes': args['probe_episodes'],
+        'probe_window': args['probe_window'],
+        'probe_threshold': args['probe_threshold'],
     }
 
     if is_eval:
@@ -313,10 +330,60 @@ def eval_bc(config, ckpt_name, save_episode=True):
     return success_rate, avg_return
 
 
+def _probe_random_episodes(policy, dataset, n_episodes, window, threshold):
+    episode_ids = np.asarray(dataset.episode_ids)
+    replace = len(episode_ids) < n_episodes
+    chosen = np.random.choice(episode_ids, size=n_episodes, replace=replace)
+    records = []
+    for episode_id in chosen:
+        image, qpos, action, is_pad, sampled_id, start_ts = dataset.sample_window(int(episode_id))
+        record = probe_policy(
+            policy,
+            qpos.unsqueeze(0).cuda(),
+            image.unsqueeze(0).cuda(),
+            action.unsqueeze(0).cuda(),
+            is_pad.unsqueeze(0).cuda(),
+            window=window,
+            threshold=threshold,
+        )
+        record["episode_id"] = int(sampled_id)
+        record["start_ts"] = int(start_ts)
+        records.append(record)
+    return records
+
+
 def forward_pass(data, policy):
-    image_data, qpos_data, action_data, is_pad = data
+    image_data, qpos_data, action_data, is_pad = data[:4]
     image_data, qpos_data, action_data, is_pad = image_data.cuda(), qpos_data.cuda(), action_data.cuda(), is_pad.cuda()
     return policy(qpos_data, image_data, action_data, is_pad) # TODO remove None
+
+
+def _log_feedback_probe(ckpt_dir, record):
+    log_path = os.path.join(ckpt_dir, 'feedback_probes.jsonl')
+    with open(log_path, 'a') as f:
+        f.write(json.dumps(record) + '\n')
+
+    conflict = record['conflict']
+    xs = [i + 1 for i, value in enumerate(conflict) if value is not None]
+    ys = [value for value in conflict if value is not None]
+    if not xs:
+        return
+    plot_path = os.path.join(
+        ckpt_dir,
+        f"feedback_probe_epoch_{record['epoch']}_batch_{record['batch']}"
+        f"_ep_{record['episode_id']}_t_{record['start_ts']}.png",
+    )
+    plt.figure()
+    plt.plot(xs, ys, marker='o')
+    if record['K'] is not None:
+        plt.axvline(record['K'], color='r', linestyle='--', label=f"K={record['K']}")
+        plt.legend()
+    plt.xlabel('boundary K (actions still tied to this observation)')
+    plt.ylabel('gradient conflict')
+    plt.title(f"episode {record['episode_id']}  t={record['start_ts']}")
+    plt.tight_layout()
+    plt.savefig(plot_path)
+    plt.close()
 
 
 def train_bc(train_dataloader, val_dataloader, config):
@@ -336,6 +403,11 @@ def train_bc(train_dataloader, val_dataloader, config):
     validation_history = []
     min_val_loss = np.inf
     best_ckpt_info = None
+    probe_every = config.get('probe_every', 0)
+    probe_episodes = config.get('probe_episodes', 5)
+    probe_window = config.get('probe_window', 2)
+    probe_threshold = config.get('probe_threshold', 0.2)
+    global_step = 0
     for epoch in tqdm(range(num_epochs)):
         print(f'\nEpoch {epoch}')
         # validation
@@ -369,6 +441,29 @@ def train_bc(train_dataloader, val_dataloader, config):
             optimizer.step()
             optimizer.zero_grad()
             train_history.append(detach_dict(forward_dict))
+            global_step += 1
+            # Separate forward from the optimizer step. The probe uses a zero
+            # latent and autograd.grad, so it does not write into parameter .grad.
+            if probe_every and policy_class == 'ACT' and global_step % probe_every == 0:
+                # The training batch is one random window. The probe instead draws
+                # its own episodes so each check covers several demonstrations.
+                for record in _probe_random_episodes(
+                    policy,
+                    train_dataloader.dataset,
+                    probe_episodes,
+                    probe_window,
+                    probe_threshold,
+                ):
+                    record.update({
+                        'epoch': epoch,
+                        'batch': batch_idx,
+                        'step': global_step,
+                    })
+                    _log_feedback_probe(ckpt_dir, record)
+                    print(
+                        f"feedback probe step {global_step}: "
+                        f"episode {record['episode_id']} t={record['start_ts']} K={record['K']}"
+                    )
         epoch_summary = compute_dict_mean(train_history[(batch_idx+1)*epoch:(batch_idx+1)*(epoch+1)])
         epoch_train_loss = epoch_summary['loss']
         print(f'Train loss: {epoch_train_loss:.5f}')
@@ -431,5 +526,13 @@ if __name__ == '__main__':
     parser.add_argument('--hidden_dim', action='store', type=int, help='hidden_dim', required=False)
     parser.add_argument('--dim_feedforward', action='store', type=int, help='dim_feedforward', required=False)
     parser.add_argument('--temporal_agg', action='store_true')
-    
+    parser.add_argument('--probe_every', action='store', type=int, default=20,
+                        help='gradient-conflict probe every N training batches; 0 disables')
+    parser.add_argument('--probe_episodes', action='store', type=int, default=5,
+                        help='random demonstrations to probe each time')
+    parser.add_argument('--probe_window', action='store', type=int, default=2,
+                        help='gradients on each side of a candidate boundary')
+    parser.add_argument('--probe_threshold', action='store', type=float, default=0.2,
+                        help='minimum conflict for a boundary peak')
+
     main(vars(parser.parse_args()))

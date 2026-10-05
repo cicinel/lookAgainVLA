@@ -75,17 +75,22 @@ class DETRVAE(nn.Module):
         self.latent_out_proj = nn.Linear(self.latent_dim, hidden_dim) # project latent sample to embedding
         self.additional_pos_embed = nn.Embedding(2, hidden_dim) # learned position embedding for proprio and latent
 
-    def forward(self, qpos, image, env_state, actions=None, is_pad=None):
+    def forward(self, qpos, image, env_state, actions=None, is_pad=None, probe_mode=False):
         """
         qpos: batch, qpos_dim
         image: batch, num_cam, channel, height, width
         env_state: None
         actions: batch, seq, action_dim
+        probe_mode: if True, ignore the demonstrated actions when building the CVAE
+            latent and use the zero prior instead. Action targets are still available
+            to the caller for a per-horizon loss. This matches deployment, where the
+            future actions are unknown.
         """
-        is_training = actions is not None # train or val
+        # Probe passes actions so the caller can score them, but must not encode them.
+        use_posterior = actions is not None and not probe_mode
         bs, _ = qpos.shape
         ### Obtain latent z from action sequence
-        if is_training:
+        if use_posterior:
             # project action sequence to embedding dim, and concat with a CLS token
             action_embed = self.encoder_action_proj(actions) # (bs, seq, hidden_dim)
             qpos_embed = self.encoder_joint_proj(qpos)  # (bs, hidden_dim)
@@ -128,15 +133,19 @@ class DETRVAE(nn.Module):
             # fold camera dimension into width dimension
             src = torch.cat(all_cam_features, axis=3)
             pos = torch.cat(all_cam_pos, axis=3)
-            hs = self.transformer(src, None, self.query_embed.weight, pos, latent_input, proprio_input, self.additional_pos_embed.weight)[0]
+            hs, obs_tokens = self.transformer(src, None, self.query_embed.weight, pos, latent_input, proprio_input, self.additional_pos_embed.weight)
+            # Index 0 is the first decoder layer. Upstream ACT does this; keep it
+            # for the baseline and for this method so the two stay comparable.
+            hs = hs[0]
         else:
             qpos = self.input_proj_robot_state(qpos)
             env_state = self.input_proj_env_state(env_state)
             transformer_input = torch.cat([qpos, env_state], axis=1) # seq length = 2
-            hs = self.transformer(transformer_input, None, self.query_embed.weight, self.pos.weight)[0]
+            hs, obs_tokens = self.transformer(transformer_input, None, self.query_embed.weight, self.pos.weight)
+            hs = hs[0]
         a_hat = self.action_head(hs)
         is_pad_hat = self.is_pad_head(hs)
-        return a_hat, is_pad_hat, [mu, logvar]
+        return a_hat, is_pad_hat, [mu, logvar], obs_tokens
 
 
 
