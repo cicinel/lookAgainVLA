@@ -1,0 +1,80 @@
+{
+  "episode_idx": 46,
+  "dataset_dir": "/home/matei-coldea/Desktop/graident-research-act/Gradient-conflict-act/data/sim_insertion_scripted",
+  "checkpoint": "/home/matei-coldea/Desktop/graident-research-act/Gradient-conflict-act/runs/sim_insertion_scripted/seed_0/policy_best.ckpt",
+  "stride": 5,
+  "chunk_size": 100,
+  "window": 2,
+  "threshold": 0.2,
+  "merge_gap": 3,
+  "num_probes": 80,
+  "cuts": [
+    148,
+    268,
+    273,
+    264,
+    249,
+    245,
+    234,
+    282
+  ],
+  "marks": [
+    {
+      "t": 148,
+      "count": 1,
+      "cuts": [
+        148
+      ]
+    },
+    {
+      "t": 234,
+      "count": 1,
+      "cuts": [
+        234
+      ]
+    },
+    {
+      "t": 245,
+      "count": 1,
+      "cuts": [
+        245
+      ]
+    },
+    {
+      "t": 249,
+      "count": 1,
+      "cuts": [
+        249
+      ]
+    },
+    {
+      "t": 264,
+      "count": 1,
+      "cuts": [
+        264
+      ]
+    },
+    {
+      "t": 268,
+      "count": 1,
+      "cuts": [
+        268
+      ]
+    },
+    {
+      "t": 273,
+      "count": 1,
+      "cuts": [
+        273
+      ]
+    },
+    {
+      "t": 282,
+      "count": 1,
+      "cuts": [
+        282
+      ]
+    }
+  ],
+  "note": "Upstream ACT reads the first decoder layer only."
+}

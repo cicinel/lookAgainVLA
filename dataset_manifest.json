@@ -1,0 +1,1010 @@
+{
+  "sim_insertion_human": [
+    {
+      "name": "episode_0.hdf5",
+      "id": "1KrEtCH-63ULZ8DDmndUyltoZlbKIrc6f",
+      "size": 460924944
+    },
+    {
+      "name": "episode_1.hdf5",
+      "id": "1xrPBT9rhBn1iihTennK50Kf6J55758M6",
+      "size": 460924944
+    },
+    {
+      "name": "episode_2.hdf5",
+      "id": "1Z2PPIYT06BihIfgyfrviNIP6Znyr2hOI",
+      "size": 460924944
+    },
+    {
+      "name": "episode_3.hdf5",
+      "id": "1oRrDG2hpK_4ZtVe5gZYR4T7kh2K3nhF7",
+      "size": 460924944
+    },
+    {
+      "name": "episode_4.hdf5",
+      "id": "1Z-p1f_jXmXT4UVxt4V4mlLZcYBkkQyJq",
+      "size": 460924944
+    },
+    {
+      "name": "episode_5.hdf5",
+      "id": "1pCARnU_9AhBTDHGrjZhy49hY8CZLtSW6",
+      "size": 460924944
+    },
+    {
+      "name": "episode_6.hdf5",
+      "id": "1mBiRHrehO7Q64howwmVAeD6iHsH8u3so",
+      "size": 460924944
+    },
+    {
+      "name": "episode_7.hdf5",
+      "id": "1_XWiKI-7j-8ZNuXs-GkfvODnaEdxVmeC",
+      "size": 460924944
+    },
+    {
+      "name": "episode_8.hdf5",
+      "id": "1ChxC3oa4PtldRmYeei9-UBFHHMqQbzbf",
+      "size": 460924944
+    },
+    {
+      "name": "episode_9.hdf5",
+      "id": "1kiL0EtMg85hZoBDG_i4nuHEfunsuV0EU",
+      "size": 460924944
+    },
+    {
+      "name": "episode_10.hdf5",
+      "id": "14HlsrHphqR1UiA4gh4-NfEuseEfbgLPn",
+      "size": 460924944
+    },
+    {
+      "name": "episode_11.hdf5",
+      "id": "1Y1VhSNiw-H19bDS30ltBFs-EMhWrnDjz",
+      "size": 460924944
+    },
+    {
+      "name": "episode_12.hdf5",
+      "id": "1ypAZEVYZb_THgzDcDlQR57xXXo_2ts86",
+      "size": 460924944
+    },
+    {
+      "name": "episode_13.hdf5",
+      "id": "1yZHbHvKAJ5EaVslqxZD0G6my3tJao0Tg",
+      "size": 460924944
+    },
+    {
+      "name": "episode_14.hdf5",
+      "id": "1WGTit0H8VBNmxNPqQz4qmJYZv6RtF1ti",
+      "size": 460924944
+    },
+    {
+      "name": "episode_15.hdf5",
+      "id": "1bbtOi5_PuKUfCpJsPieZ3JAUtIs5NixO",
+      "size": 460924944
+    },
+    {
+      "name": "episode_16.hdf5",
+      "id": "1kSjLbcmBqziU9ItkeeW1N6BkDgJDmQI-",
+      "size": 460924944
+    },
+    {
+      "name": "episode_17.hdf5",
+      "id": "1E55g9H9S-bjjfK4R7yJHk_LvMpxoHQf-",
+      "size": 460924944
+    },
+    {
+      "name": "episode_18.hdf5",
+      "id": "1KxsilvIz8DdfACNNsAcbo5Vma_3yzohn",
+      "size": 460924944
+    },
+    {
+      "name": "episode_19.hdf5",
+      "id": "1fQ25b8-aLauuMlYWDZq2FyCY4vm5IajG",
+      "size": 460924944
+    },
+    {
+      "name": "episode_20.hdf5",
+      "id": "1WFdqPFDrlNZYAA-W3kZn8tK_vz3FiPyv",
+      "size": 460924944
+    },
+    {
+      "name": "episode_21.hdf5",
+      "id": "1ADpL0bb3Vds85w4yUNuCL_Kb26EaJOl9",
+      "size": 460924944
+    },
+    {
+      "name": "episode_22.hdf5",
+      "id": "1kiLuj253L5Pa2F-bqPzR6QgDY1MmY3hX",
+      "size": 460924944
+    },
+    {
+      "name": "episode_23.hdf5",
+      "id": "1Dep920M2pagaw1u7GLD_vktTkbp4rtry",
+      "size": 460924944
+    },
+    {
+      "name": "episode_24.hdf5",
+      "id": "1GuvWwoo6Dqspzmr8VD400Kjs7F-jhc54",
+      "size": 460924944
+    },
+    {
+      "name": "episode_25.hdf5",
+      "id": "1nAoe9BF2kSu5SN33IW9PrdCWXyp45FtV",
+      "size": 460924944
+    },
+    {
+      "name": "episode_26.hdf5",
+      "id": "1uIxKoM0QdnScnw8_C5anUPOgsw25zVto",
+      "size": 460924944
+    },
+    {
+      "name": "episode_27.hdf5",
+      "id": "1C7TCElK7opDypiyZHF2Qgx6uo25KokAN",
+      "size": 460924944
+    },
+    {
+      "name": "episode_28.hdf5",
+      "id": "19q8qxVf0i0dljgcjGUfU5vcrleM5FOGJ",
+      "size": 460924944
+    },
+    {
+      "name": "episode_29.hdf5",
+      "id": "1g0vLryokQuUDpjKwu1eZS7iEpI2ueBD9",
+      "size": 460924944
+    },
+    {
+      "name": "episode_30.hdf5",
+      "id": "1--wpJEMD-vX5IG9ptfRN3Xn9EbXvvDjj",
+      "size": 460924944
+    },
+    {
+      "name": "episode_31.hdf5",
+      "id": "1Zc6JAZvgwXc-HF7_J6vSNSPkptrdsGlS",
+      "size": 460924944
+    },
+    {
+      "name": "episode_32.hdf5",
+      "id": "1-ltgPY7Iwhi4maxjP6uSE6y9GTLA40au",
+      "size": 460924944
+    },
+    {
+      "name": "episode_33.hdf5",
+      "id": "11W33rrUxAeiX6CPtDkqQaX6P_hpNNFRM",
+      "size": 460924944
+    },
+    {
+      "name": "episode_34.hdf5",
+      "id": "1Mxs5PXPfgDOwisKcQObdpMyjdVUxzl6N",
+      "size": 460924944
+    },
+    {
+      "name": "episode_35.hdf5",
+      "id": "1LN9-7zn6b3JbYURDrOqU3RWqyevYaEvN",
+      "size": 460924944
+    },
+    {
+      "name": "episode_36.hdf5",
+      "id": "1zEjofFR1nrB0EF_0KG8CepGJyAVpyTUV",
+      "size": 460924944
+    },
+    {
+      "name": "episode_37.hdf5",
+      "id": "1RFk8Of2SOTI1e4tvkUenzT45Fuaoxadi",
+      "size": 460924944
+    },
+    {
+      "name": "episode_38.hdf5",
+      "id": "1Cj5g6nk5khZZOD3oA5odSZIetIMNlr4K",
+      "size": 460924944
+    },
+    {
+      "name": "episode_39.hdf5",
+      "id": "1RimcD4naY2PJDEoeKfvTqe0L2dZrhy9Y",
+      "size": 460924944
+    },
+    {
+      "name": "episode_40.hdf5",
+      "id": "1DUna8mBy2U8dt-7MsEk-y4zGf41Jkofy",
+      "size": 460924944
+    },
+    {
+      "name": "episode_41.hdf5",
+      "id": "1uUASpBsYb45vgBcHj2Uv7A0IKsmdxuqH",
+      "size": 460924944
+    },
+    {
+      "name": "episode_42.hdf5",
+      "id": "1fs8hl5wPDNf9Reo2mWiF8Vo_W4mMIGU7",
+      "size": 460924944
+    },
+    {
+      "name": "episode_43.hdf5",
+      "id": "18ldB-FiJ0QVibBqkJap7Pct2qk6fS_dD",
+      "size": 460924944
+    },
+    {
+      "name": "episode_44.hdf5",
+      "id": "1XCMFcOrLU4CI15U2CD57LjXJbH3KOiLk",
+      "size": 460924944
+    },
+    {
+      "name": "episode_45.hdf5",
+      "id": "19ifmX72AjCoufqsxdrWzBYn_C9FPfbs-",
+      "size": 460924944
+    },
+    {
+      "name": "episode_46.hdf5",
+      "id": "1v6EFXSAinf-FzWr2_46l-n2JmPz8wfkP",
+      "size": 460924944
+    },
+    {
+      "name": "episode_47.hdf5",
+      "id": "1zxGthErg5yaTFcVZuCbzXmmQO38NAH9q",
+      "size": 460924944
+    },
+    {
+      "name": "episode_48.hdf5",
+      "id": "18Cudl6nikDtgRolea7je8iF_gGKzynOP",
+      "size": 460924944
+    },
+    {
+      "name": "episode_49.hdf5",
+      "id": "1C1kZYyROzs-PrLc0SkDgUgMi4-L3lauE",
+      "size": 460924944
+    }
+  ],
+  "sim_insertion_scripted": [
+    {
+      "name": "episode_0.hdf5",
+      "id": "1sAwN7lFxQ3FGdmPQJJw5bXfWzq-aoFBU",
+      "size": 368740832
+    },
+    {
+      "name": "episode_1.hdf5",
+      "id": "1mdfHnMHhfisSpvl9zKB1O74D6GFjAmNE",
+      "size": 368740832
+    },
+    {
+      "name": "episode_2.hdf5",
+      "id": "1W9okcqHPVhNLBXhhEAgQ7AmQqZiAhayW",
+      "size": 368740832
+    },
+    {
+      "name": "episode_3.hdf5",
+      "id": "1lVXgS4ve0Mtb1LbzZKJREIDxIdD5PTNX",
+      "size": 368740832
+    },
+    {
+      "name": "episode_4.hdf5",
+      "id": "1g0HiVds7hBxTylmpwUZa-FmlDFaH3HPz",
+      "size": 368740832
+    },
+    {
+      "name": "episode_5.hdf5",
+      "id": "16etYikVQNQ7IvFqBb84I7Gx5sYZZxEDY",
+      "size": 368740832
+    },
+    {
+      "name": "episode_6.hdf5",
+      "id": "1DImbiNOMSGKzSPT6f4W7AXxCxNb2BtjF",
+      "size": 368740832
+    },
+    {
+      "name": "episode_7.hdf5",
+      "id": "1kziv4EgG_Lb--eYdIkg9kwykiuBAgqpG",
+      "size": 368740832
+    },
+    {
+      "name": "episode_8.hdf5",
+      "id": "1aw1wsmZGURXVUEiZgCsKVzgGEDJWumJ4",
+      "size": 368740832
+    },
+    {
+      "name": "episode_9.hdf5",
+      "id": "1FfYJ5OkI_PSE_1NYRUoflWoykxJMNAFA",
+      "size": 368740832
+    },
+    {
+      "name": "episode_10.hdf5",
+      "id": "1B7ZnuNkAuEIHkpkRnfo5hBnVeQ1gbRY_",
+      "size": 368740832
+    },
+    {
+      "name": "episode_11.hdf5",
+      "id": "1rv2kx8PY5I9xQucskvT4RGfAJLmSCklc",
+      "size": 368740832
+    },
+    {
+      "name": "episode_12.hdf5",
+      "id": "1UsOoaqlTojkN5HtZVKop7CsvdzZKEtw3",
+      "size": 368740832
+    },
+    {
+      "name": "episode_13.hdf5",
+      "id": "1dpIPYStrgKXD3uKf9yznvLSeDUE_XybY",
+      "size": 368740832
+    },
+    {
+      "name": "episode_14.hdf5",
+      "id": "12bl0nSUCI4L5sYId-Wxw6vjsmBIVGtc7",
+      "size": 368740832
+    },
+    {
+      "name": "episode_15.hdf5",
+      "id": "1uAprX3gJl0s6M8cLZw0oRzoGWbBCxFJn",
+      "size": 368740832
+    },
+    {
+      "name": "episode_16.hdf5",
+      "id": "1LvJp_NRc4CcrXxl61-WOZDRy2fpAfcay",
+      "size": 368740832
+    },
+    {
+      "name": "episode_17.hdf5",
+      "id": "1K3bSQPEOpGghLWZsUnDWZ8CCRk5VHGqF",
+      "size": 368740832
+    },
+    {
+      "name": "episode_18.hdf5",
+      "id": "13KKWbCY7E9UulgU3HuZ4qMnxPyANEQto",
+      "size": 368740832
+    },
+    {
+      "name": "episode_19.hdf5",
+      "id": "1KD6SnQpv28S0beb-xk4WM-Kb13F5gDEO",
+      "size": 368740832
+    },
+    {
+      "name": "episode_20.hdf5",
+      "id": "1TRkN486C3dTzspDNqG2uHqablYcYGiBG",
+      "size": 368740832
+    },
+    {
+      "name": "episode_21.hdf5",
+      "id": "1UDUWX99pnCRcbhKhxVar8DJQgCNtgRHm",
+      "size": 368740832
+    },
+    {
+      "name": "episode_22.hdf5",
+      "id": "1NMpy9FsFSDzkYTYFNEEC2ucSMiQp-w3C",
+      "size": 368740832
+    },
+    {
+      "name": "episode_23.hdf5",
+      "id": "1LHZk6oeChylSxeqfYX7NYU0w3tZdrr6F",
+      "size": 368740832
+    },
+    {
+      "name": "episode_24.hdf5",
+      "id": "1JpXf_r1zyaCJ7TUhO71FpRYsNNGJYN9M",
+      "size": 368740832
+    },
+    {
+      "name": "episode_25.hdf5",
+      "id": "1ERku2chD6UtXrcsPbAsZOIyquJxUoM38",
+      "size": 368740832
+    },
+    {
+      "name": "episode_26.hdf5",
+      "id": "1d0JtURt979QA7GaLvtYXA6m9itiiL1vV",
+      "size": 368740832
+    },
+    {
+      "name": "episode_27.hdf5",
+      "id": "1SCMaMlXVAfzBhekg93DcDuhqE__l-hwy",
+      "size": 368740832
+    },
+    {
+      "name": "episode_28.hdf5",
+      "id": "1r7WNF_ibsX6-D-xH91VF49wT57t0z1zP",
+      "size": 368740832
+    },
+    {
+      "name": "episode_29.hdf5",
+      "id": "1liCOe5FFoCg0Y496vzXHdcXYWRbwJwJo",
+      "size": 368740832
+    },
+    {
+      "name": "episode_30.hdf5",
+      "id": "1TkVRpOPeqWPDiFouRBzGRJG1PqIKmJYH",
+      "size": 368740832
+    },
+    {
+      "name": "episode_31.hdf5",
+      "id": "1lksbJDBmosO-saMLYEUg1wKorKapQ8QC",
+      "size": 368740832
+    },
+    {
+      "name": "episode_32.hdf5",
+      "id": "1v_hlxKJNT0C9WqYouYOxmCdTcHjRPI8-",
+      "size": 368740832
+    },
+    {
+      "name": "episode_33.hdf5",
+      "id": "1CLtRkJNrNCtRYynv58KbS1c5sPXQ3m9N",
+      "size": 368740832
+    },
+    {
+      "name": "episode_34.hdf5",
+      "id": "11NZUKXdDFDtmFjLN9ctKY6k1SuEL9hRo",
+      "size": 368740832
+    },
+    {
+      "name": "episode_35.hdf5",
+      "id": "1c0DENMmNAAGYlrrKAAALF8iOsPtPHKiY",
+      "size": 368740832
+    },
+    {
+      "name": "episode_36.hdf5",
+      "id": "1AevSWVHIPCF06Bhf4wSG0kFBKhG7xOh8",
+      "size": 368740832
+    },
+    {
+      "name": "episode_37.hdf5",
+      "id": "1L1S9YvFst3gazQkeY7RVOsIUOTP5BfHc",
+      "size": 368740832
+    },
+    {
+      "name": "episode_38.hdf5",
+      "id": "1bOm_RflpWEy8t9KZVUzAfq9LohUWDoH7",
+      "size": 368740832
+    },
+    {
+      "name": "episode_39.hdf5",
+      "id": "1KzYj0QxYIoeA17c6TiqeN2rwPdUjLdqF",
+      "size": 368740832
+    },
+    {
+      "name": "episode_40.hdf5",
+      "id": "1-P7M5K6hOXC9DFw-SRfU65uZCoXuUarW",
+      "size": 368740832
+    },
+    {
+      "name": "episode_41.hdf5",
+      "id": "1sxSMBxN-aoLRPPULs6m6Rg_L9MwqCyDp",
+      "size": 368740832
+    },
+    {
+      "name": "episode_42.hdf5",
+      "id": "14-lvqaAGdbr0hHCHxxnarp-g9fC19Vo9",
+      "size": 368740832
+    },
+    {
+      "name": "episode_43.hdf5",
+      "id": "1ZM_53KNKP35LogXLbm-d2IOx5JD5tF5H",
+      "size": 368740832
+    },
+    {
+      "name": "episode_44.hdf5",
+      "id": "1OkGeQlVprZ37rF8ioaXOXh0gRYqAeVsD",
+      "size": 368740832
+    },
+    {
+      "name": "episode_45.hdf5",
+      "id": "1r1xHb8laeDQ_dweHb0xvN908HMYRkFrT",
+      "size": 368740832
+    },
+    {
+      "name": "episode_46.hdf5",
+      "id": "1l3lQGUS7fdh8mp8i6-S5TjAOKp2t722Q",
+      "size": 368740832
+    },
+    {
+      "name": "episode_47.hdf5",
+      "id": "1-EzUKAuOvm879Bs3_T1CwcjVkUX0bwr5",
+      "size": 368740832
+    },
+    {
+      "name": "episode_48.hdf5",
+      "id": "1wfMSZ24oOh5KR_0aaP3Cnu_c4ZCveduB",
+      "size": 368740832
+    },
+    {
+      "name": "episode_49.hdf5",
+      "id": "17EuCUWS6uCCr6yyNzpXdcdE-_TTNCKtf",
+      "size": 368740832
+    }
+  ],
+  "sim_transfer_cube_human": [
+    {
+      "name": "episode_0.hdf5",
+      "id": "1ixmq-5iRwjJ0lbTHXvXhFZGAFPIkMQj5",
+      "size": 368740832
+    },
+    {
+      "name": "episode_1.hdf5",
+      "id": "1wLWrDtyl9yLUnQnTIE8e-qgEsZhQXcLE",
+      "size": 368740832
+    },
+    {
+      "name": "episode_2.hdf5",
+      "id": "1bKMP0rgtgNGumpEuP6tcTJZqDGhc7nPk",
+      "size": 368740832
+    },
+    {
+      "name": "episode_3.hdf5",
+      "id": "10ZQlfNmJtipYl_7Dll_tuOjxoWY9VEln",
+      "size": 368740832
+    },
+    {
+      "name": "episode_4.hdf5",
+      "id": "1LJPge7dV_x_tEEHQ-kv_2W-fd4t7X6Ue",
+      "size": 368740832
+    },
+    {
+      "name": "episode_5.hdf5",
+      "id": "1-NY2HBFil7RO5sTFC-GYVk3oLcFxzWuJ",
+      "size": 368740832
+    },
+    {
+      "name": "episode_6.hdf5",
+      "id": "1ebKGmCxD2318Xp2nJBXN1aqRAaM86ng6",
+      "size": 368740832
+    },
+    {
+      "name": "episode_7.hdf5",
+      "id": "1kE7hnrN5ueYh-SRm905eoFvPLHi6GBQr",
+      "size": 368740832
+    },
+    {
+      "name": "episode_8.hdf5",
+      "id": "1xGb0j3AHDgb_YHdkbkapyDM6hVvYUQY5",
+      "size": 368740832
+    },
+    {
+      "name": "episode_9.hdf5",
+      "id": "1vb7svOtGoBk2QEbkgDBY_tDC3IK9AYwd",
+      "size": 368740832
+    },
+    {
+      "name": "episode_10.hdf5",
+      "id": "1yclX0QPQd8wgtF2OarYVxWAD6yL3A5_s",
+      "size": 368740832
+    },
+    {
+      "name": "episode_11.hdf5",
+      "id": "1NdSeQ8CbnegwKsmZByEcTbMcwVv0ngcl",
+      "size": 368740832
+    },
+    {
+      "name": "episode_12.hdf5",
+      "id": "1CmIBejLaqE7C-TEFBTmLnb_FnM8NZumA",
+      "size": 368740832
+    },
+    {
+      "name": "episode_13.hdf5",
+      "id": "1wWWUw5td0WLL36BJd1CBJKvYk5ZNPDhY",
+      "size": 368740832
+    },
+    {
+      "name": "episode_14.hdf5",
+      "id": "1zxBLDsJEE3xZPD38n4pkcj7d2EYS0DA9",
+      "size": 368740832
+    },
+    {
+      "name": "episode_15.hdf5",
+      "id": "1RZfMnE6d3W1syr9tVmtLUNRcdNy4-7rA",
+      "size": 368740832
+    },
+    {
+      "name": "episode_16.hdf5",
+      "id": "1-enxdqykB3PXSwoPkCZkksyEtVfwTdaw",
+      "size": 368740832
+    },
+    {
+      "name": "episode_17.hdf5",
+      "id": "1c9avt2hLn7ocN44G92pAI8IiGrpI9tHm",
+      "size": 368740832
+    },
+    {
+      "name": "episode_18.hdf5",
+      "id": "1RL1UuIQjgvmjaos1OwFUovBkFZ8U8uSJ",
+      "size": 368740832
+    },
+    {
+      "name": "episode_19.hdf5",
+      "id": "1k6QYzuqZ2AdEtEtu6IA9aGfErbd9pjVC",
+      "size": 368740832
+    },
+    {
+      "name": "episode_20.hdf5",
+      "id": "1QGegdf0HR2Pp5LT8LozlpVX3KvLYisEC",
+      "size": 368740832
+    },
+    {
+      "name": "episode_21.hdf5",
+      "id": "1XdqOm6XL_Z_5BsTL4MzdLQEHvjkdT9wb",
+      "size": 368740832
+    },
+    {
+      "name": "episode_22.hdf5",
+      "id": "1ZktgaYBYMlO8-4Ge2shid3qn0zb035HN",
+      "size": 368740832
+    },
+    {
+      "name": "episode_23.hdf5",
+      "id": "1PcektnVq1TRKbKSqxu9FMfGNrwf3e97a",
+      "size": 368740832
+    },
+    {
+      "name": "episode_24.hdf5",
+      "id": "1y2ymaVg87P7GTQvw9rvBA66JmlVN9yI1",
+      "size": 368740832
+    },
+    {
+      "name": "episode_25.hdf5",
+      "id": "16ML2OW9qE-8BegEKKhnEiS9JhMGXf1XN",
+      "size": 368740832
+    },
+    {
+      "name": "episode_26.hdf5",
+      "id": "1OftLzrcsyomCpXKvryuKaGiZ6eIiyVVv",
+      "size": 368740832
+    },
+    {
+      "name": "episode_27.hdf5",
+      "id": "1GKH6H6znlVzWlHx0D_4Lj0aLxTPdiziu",
+      "size": 368740832
+    },
+    {
+      "name": "episode_28.hdf5",
+      "id": "12gr5XM0WPu1R3A97J0nXzWDN1j_NP8_T",
+      "size": 368740832
+    },
+    {
+      "name": "episode_29.hdf5",
+      "id": "1ci1C-oTmChxh-bzME_YdZm75CUQZjFaV",
+      "size": 368740832
+    },
+    {
+      "name": "episode_30.hdf5",
+      "id": "1g5AMnf18UWdT2Xwc6t4sof1ukfnFuUzm",
+      "size": 368740832
+    },
+    {
+      "name": "episode_31.hdf5",
+      "id": "11QGLDwD8swrYlOee-WxBes0rKJh-WxC1",
+      "size": 368740832
+    },
+    {
+      "name": "episode_32.hdf5",
+      "id": "1Y4xAPhxop00w-duLQGXkcj2_SRbhIynP",
+      "size": 368740832
+    },
+    {
+      "name": "episode_33.hdf5",
+      "id": "11MeHsO2JV-ainuIMYaNqYTMjOSEQMNFz",
+      "size": 368740832
+    },
+    {
+      "name": "episode_34.hdf5",
+      "id": "1MDUO-9lmwRoL5NvUUA4QwEo72GRjrNH-",
+      "size": 368740832
+    },
+    {
+      "name": "episode_35.hdf5",
+      "id": "1glM76AxmX0rDI2DtQeiFqQtzZoVFIPE_",
+      "size": 368740832
+    },
+    {
+      "name": "episode_36.hdf5",
+      "id": "1itdJ1-yJTHwdOAlbyF-Dg-kDrqPCWgcn",
+      "size": 368740832
+    },
+    {
+      "name": "episode_37.hdf5",
+      "id": "1qXgK6JzX-EEBKvPYkX9KQu0Ekezx6vRB",
+      "size": 368740832
+    },
+    {
+      "name": "episode_38.hdf5",
+      "id": "1bp32vh8lpE9Z3z_ahQhe0Y8ly95nCM8T",
+      "size": 368740832
+    },
+    {
+      "name": "episode_39.hdf5",
+      "id": "1iNy6JBo_Drs_a9hWr-vRecwYk90UqVt9",
+      "size": 368740832
+    },
+    {
+      "name": "episode_40.hdf5",
+      "id": "1rJvcLBuXXwFhD_2SPYHJxJgC2tHvyjly",
+      "size": 368740832
+    },
+    {
+      "name": "episode_41.hdf5",
+      "id": "1t2Bxb05nflX-zPtFwkFc6IqMfUX27KxW",
+      "size": 368740832
+    },
+    {
+      "name": "episode_42.hdf5",
+      "id": "1T_vDS7iUP8kkx52JXR38bQB8txKMuyC3",
+      "size": 368740832
+    },
+    {
+      "name": "episode_43.hdf5",
+      "id": "1MRB_Fn9gbl0ZrSLdF5kQs_AF-hINoXaA",
+      "size": 368740832
+    },
+    {
+      "name": "episode_44.hdf5",
+      "id": "1YLQL1evY6kOGpV5Us0IsByM3WS-VDbtQ",
+      "size": 368740832
+    },
+    {
+      "name": "episode_45.hdf5",
+      "id": "1dvLOopZYmN3rwImJLNdj3krOpmwVFuYd",
+      "size": 368740832
+    },
+    {
+      "name": "episode_46.hdf5",
+      "id": "1Rq-pu549H_KYSALkv-X2HQ1VoXxNQrD0",
+      "size": 368740832
+    },
+    {
+      "name": "episode_47.hdf5",
+      "id": "1dvyu-MVcv2p7whbQN0hDeBMO01lQJOnt",
+      "size": 368740832
+    },
+    {
+      "name": "episode_48.hdf5",
+      "id": "18smMymtr8tIxaNUQ61gW6dG50pt3MvGq",
+      "size": 368740832
+    },
+    {
+      "name": "episode_49.hdf5",
+      "id": "1Nk7l53d9sJoGDBKAOnNrExX5nLacATc6",
+      "size": 368740832
+    }
+  ],
+  "sim_transfer_cube_scripted": [
+    {
+      "name": "episode_0.hdf5",
+      "id": "1hPLu8KKe4Cmmqjzz6ka6dz2ubY7X1T40",
+      "size": 368740832
+    },
+    {
+      "name": "episode_1.hdf5",
+      "id": "1JQxr9ja-HR9feJLylWp_ZzUHIUzLMj7s",
+      "size": 368740832
+    },
+    {
+      "name": "episode_2.hdf5",
+      "id": "1UQezVPJ6Jq3ATot6LpeEXTWSctaDO0-q",
+      "size": 368740832
+    },
+    {
+      "name": "episode_3.hdf5",
+      "id": "1vuIX9HiWGaw5JUUttaNpd813JiINkC-o",
+      "size": 368740832
+    },
+    {
+      "name": "episode_4.hdf5",
+      "id": "10IUFIZaCYHwRD87fc1gmIDS0PaPDVFlv",
+      "size": 368740832
+    },
+    {
+      "name": "episode_5.hdf5",
+      "id": "1nCFsqo3-dV1wihS1iLvuFEIDCdEfLIkC",
+      "size": 368740832
+    },
+    {
+      "name": "episode_6.hdf5",
+      "id": "1C2TQ5Lt-HRqMigkVyaYYzsQ7mXUgnFnp",
+      "size": 368740832
+    },
+    {
+      "name": "episode_7.hdf5",
+      "id": "19gaZxc5JCcj8y1QXoHMhcjYaw4JV0UrW",
+      "size": 368740832
+    },
+    {
+      "name": "episode_8.hdf5",
+      "id": "1EPog3rYPhQd85JNW5HeQWOx788TPGQVX",
+      "size": 368740832
+    },
+    {
+      "name": "episode_9.hdf5",
+      "id": "1HT0qCKK0I0G6NU_u04uEyuKA-oxvPoIX",
+      "size": 368740832
+    },
+    {
+      "name": "episode_10.hdf5",
+      "id": "1FXdabQo8OyxKwKqLHqVzAsiA_4r8Zc3h",
+      "size": 368740832
+    },
+    {
+      "name": "episode_11.hdf5",
+      "id": "1EFs4eKvOOPpowtDgHrzFQz58J_WTqv9J",
+      "size": 368740832
+    },
+    {
+      "name": "episode_12.hdf5",
+      "id": "1lZnSJaJQIv3HU_1NMLaaiwLz0G55M-Si",
+      "size": 368740832
+    },
+    {
+      "name": "episode_13.hdf5",
+      "id": "1snKOB9dE7yhsLrQ-MhxXFGoUq3Sx8UL4",
+      "size": 368740832
+    },
+    {
+      "name": "episode_14.hdf5",
+      "id": "1ZugR4kKLZLeSihJcRk38eu5azLKUDrkS",
+      "size": 368740832
+    },
+    {
+      "name": "episode_15.hdf5",
+      "id": "1zJ_LW2TEWpKU_rHoY7NE1wVacVF4cS5P",
+      "size": 368740832
+    },
+    {
+      "name": "episode_16.hdf5",
+      "id": "1MK8-oRfHROvl8otgBJ39InEzfIxe1wSo",
+      "size": 368740832
+    },
+    {
+      "name": "episode_17.hdf5",
+      "id": "1yW2SgadeTD8wH6NC2nw99uLwMlhweIex",
+      "size": 368740832
+    },
+    {
+      "name": "episode_18.hdf5",
+      "id": "1qtzhxLyv0YKNLFzBWFqMZCulRji-aLil",
+      "size": 368740832
+    },
+    {
+      "name": "episode_19.hdf5",
+      "id": "1qCewQRk3DFHBtKEmm9Y56WnBihJf6l7A",
+      "size": 368740832
+    },
+    {
+      "name": "episode_20.hdf5",
+      "id": "1FHucb1VxPhrQScLku0b4wYyYSGG2FfpR",
+      "size": 368740832
+    },
+    {
+      "name": "episode_21.hdf5",
+      "id": "14h6oDzYeuTbjE7pfUcD-ZBJ30Dvm94o7",
+      "size": 368740832
+    },
+    {
+      "name": "episode_22.hdf5",
+      "id": "1TXcbdK0KrGpGWj02r97GEcILFT9Mojo7",
+      "size": 368740832
+    },
+    {
+      "name": "episode_23.hdf5",
+      "id": "1LFVjxpcCwJJHFcZkyoava0yKUm0PdoG9",
+      "size": 368740832
+    },
+    {
+      "name": "episode_24.hdf5",
+      "id": "1sTo75JGrFEUd-k_F_-m2VAqJarwN6o2Q",
+      "size": 368740832
+    },
+    {
+      "name": "episode_25.hdf5",
+      "id": "1v0WKS6Y1b60mBAWI0NOqykmNF7xsgO0v",
+      "size": 368740832
+    },
+    {
+      "name": "episode_26.hdf5",
+      "id": "1UiNmXIbud-0kLZ2o_Rf8omm-awdCHLx8",
+      "size": 368740832
+    },
+    {
+      "name": "episode_27.hdf5",
+      "id": "1PNT_CqDJgInAOMM9gUGZalfhSq_dh13Z",
+      "size": 368740832
+    },
+    {
+      "name": "episode_28.hdf5",
+      "id": "1NWAKTvdiqEH7r-6LAI24-m9HSC4xzJCb",
+      "size": 368740832
+    },
+    {
+      "name": "episode_29.hdf5",
+      "id": "1gHXzfCOjpI4xjUYpG3QHtGTltWyOW4Qe",
+      "size": 368740832
+    },
+    {
+      "name": "episode_30.hdf5",
+      "id": "1k7xpllPK_D61kGQaG8lQQ-pRBpYwcHDW",
+      "size": 368740832
+    },
+    {
+      "name": "episode_31.hdf5",
+      "id": "1VLi2cR8wewOiI4CMrMN8myoSOVrYcj9L",
+      "size": 368740832
+    },
+    {
+      "name": "episode_32.hdf5",
+      "id": "12LeW29O1gEKSksa72wHxRbqjLqahHn_0",
+      "size": 368740832
+    },
+    {
+      "name": "episode_33.hdf5",
+      "id": "1016pE9BsBqXDs9MOZp3AGCQBTGW9zAjH",
+      "size": 368740832
+    },
+    {
+      "name": "episode_34.hdf5",
+      "id": "1p8n9XOQvDe5fddnGqkne3EWdxCaJcrE7",
+      "size": 368740832
+    },
+    {
+      "name": "episode_35.hdf5",
+      "id": "1TQ0ZZFIB3JBRitz80h554miBwVy9I9Ju",
+      "size": 368740832
+    },
+    {
+      "name": "episode_36.hdf5",
+      "id": "1jQvIkPR8DOQURct_bU3Uj7C3DgFt7T2R",
+      "size": 368740832
+    },
+    {
+      "name": "episode_37.hdf5",
+      "id": "1Sszc4TfJ8oKocBkK4u2yfz9XLMD4f1c_",
+      "size": 368740832
+    },
+    {
+      "name": "episode_38.hdf5",
+      "id": "1XIJXH44kfXlXW_Ojd9HM84H9YQNvOLbt",
+      "size": 368740832
+    },
+    {
+      "name": "episode_39.hdf5",
+      "id": "1gpKmA7Y0g-nJeg4_k-zcRR-ECESp7MnH",
+      "size": 368740832
+    },
+    {
+      "name": "episode_40.hdf5",
+      "id": "1DhgzbzdYc6hHKL4r8iuU6KAwtjrJ_--Y",
+      "size": 368740832
+    },
+    {
+      "name": "episode_41.hdf5",
+      "id": "1cOPdFvPUmuLmzbacqMT4Lz4Vi_gV8o-n",
+      "size": 368740832
+    },
+    {
+      "name": "episode_42.hdf5",
+      "id": "1yBSvnAR6TPqF7-m-zBQcbYNjTbeR5Ygt",
+      "size": 368740832
+    },
+    {
+      "name": "episode_43.hdf5",
+      "id": "1cU8mu3aCY_0tDRdfMdwjFzDEcdwnquv4",
+      "size": 368740832
+    },
+    {
+      "name": "episode_44.hdf5",
+      "id": "1_JNoHqNPSgdGm2FhvPtgpEY7hENPIeEN",
+      "size": 368740832
+    },
+    {
+      "name": "episode_45.hdf5",
+      "id": "1zrqzK04eZiW7PpEkOIeDvnyCxdnVPnI6",
+      "size": 368740832
+    },
+    {
+      "name": "episode_46.hdf5",
+      "id": "1C4WcG7qp16eGWr-UMWy9BtlKyV26exo6",
+      "size": 368740832
+    },
+    {
+      "name": "episode_47.hdf5",
+      "id": "1LHH4JR0expWcRpPEbaZQUxjw4r6fuUrX",
+      "size": 368740832
+    },
+    {
+      "name": "episode_48.hdf5",
+      "id": "1pnGIOd-E4-rhz2P3VxpknMKRZCoKt6eI",
+      "size": 368740832
+    },
+    {
+      "name": "episode_49.hdf5",
+      "id": "1GKReZHrXU73NMiC5zKCq_UtqPVtYq8eo",
+      "size": 368740832
+    }
+  ]
+}

@@ -138,3 +138,19 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+.venv/
+.venv-act/
+runs/
+demos/
+
+# RunPod package (stubs, checkpoints tarball)
+exp1/runpod/
+
+# Large experiment data / artifacts (not suitable for git)
+exp1_data/
+exp1/rollouts/
+exp1/mimicgen/
+exp1/libero_10/
+exp1/closed_loop/
+exp1/closed_loop_v3/
+.claude/
